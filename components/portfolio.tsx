@@ -47,6 +47,16 @@ const portfolioItems: PortfolioItem[] = [
     description: "A compact logo mark designed for Garage Door Intel.",
     imageClassName: "object-contain p-12 md:p-16",
   },
+  {
+    id: 4,
+    title: "AI Hostel Concierge",
+    category: "ux",
+    categoryLabel: "AI prototype",
+    image: "/ai-hostel-concierge.png",
+    description:
+      "A multilingual, 24/7 AI guest-assistance concept inspired by my hostel experience and developed through my IT studies.",
+    imageClassName: "object-contain",
+  },
 ]
 
 export function Portfolio() {
@@ -128,7 +138,7 @@ export function Portfolio() {
               <DialogTitle className="font-serif text-3xl font-normal">{selectedItem.title}</DialogTitle>
               <DialogDescription className="leading-6 text-[#59615b]">{selectedItem.description}</DialogDescription>
             </DialogHeader>
-            <div className="relative mt-2 aspect-[4/3] bg-white">
+            <div className="relative mt-2 aspect-[4/4] bg-white">
               <Image
                 src={selectedItem.image}
                 alt={selectedItem.title}
