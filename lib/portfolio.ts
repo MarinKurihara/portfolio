@@ -17,6 +17,7 @@ type PortfolioItem = {
 export const portfolioItems: PortfolioItem[] = [
   {
     slug: "hokubu-kanko-bus",
+    builtWith: "Adobe Photoshop",
     title: "Hokubu Kanko Bus",
     category: "web",
     categoryLabel: "Website design",
