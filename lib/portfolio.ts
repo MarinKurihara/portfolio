@@ -5,7 +5,7 @@ type PortfolioItem = {
   role: string
   features: string
   builtWith?: string
-  detailImage?: { src: string; alt: string }
+  detailImages?: { src: string; alt: string }[]
   title: string
   category: "graphic" | "web" | "ux"
   categoryLabel: string
@@ -16,6 +16,26 @@ type PortfolioItem = {
 
 export const portfolioItems: PortfolioItem[] = [
   {
+    slug: "kaxeru-kitchen",
+    title: "Kaxeru × Kitchen",
+    category: "web",
+    categoryLabel: "Website, menu & social media",
+    image: "/3.png",
+    imageClassName: "object-contain",
+    detailImages: [
+      { src: "/4.png", alt: "Mobile views of the Kaxeru homepage and food truck page" },
+      { src: "/5.png", alt: "Kaxeru news, company profile, services and food truck layouts" },
+      { src: "/6.png", alt: "Japanese food truck menu with set meals, toppings and drinks" },
+      { src: "/7.png", alt: "Social posts announcing festival dates, locations and a drinks promotion" },
+    ],
+    description: "For my first design project in Japan, I helped a friend bring their food truck business online and designed the menu customers would see at the truck.",
+    challenge: "I knew my friend well, but I found it difficult to picture the design they had in mind.",
+    solution: "We met to talk through what they wanted and worked out a visual direction we were both happy with.",
+    role: "I designed the WordPress website, food menu and social media posts using the client’s existing logo.",
+    features: "Desktop and mobile layouts, an illustrated menu and event posts showing where and when to find the truck.",
+    builtWith: "Adobe Photoshop, Adobe Illustrator, WordPress",
+  },
+  {
     slug: "hokubu-kanko-bus",
     builtWith: "Adobe Photoshop",
     title: "Hokubu Kanko Bus",
@@ -23,10 +43,12 @@ export const portfolioItems: PortfolioItem[] = [
     categoryLabel: "Website design",
     image: "/hokubu-kanko-bus.png",
     imageClassName: "object-contain",
-    detailImage: {
-      src: "/hokubu-kanko-pages.png",
-      alt: "Hokubu Kanko Bus fleet comparison, charter fare guide and booking FAQs",
-    },
+    detailImages: [
+      {
+        src: "/hokubu-kanko-pages.png",
+        alt: "Hokubu Kanko Bus fleet comparison, charter fare guide and booking FAQs",
+      },
+    ],
     description: "A responsive website design for a charter bus company in Okinawa, Japan.",
     challenge: "How can group organisers compare buses and understand charter costs before requesting a quote?",
     solution: "I paired vehicle photos with seating plans and used diagrams to explain how distance and time affect fares.",

@@ -73,16 +73,16 @@ export function Portfolio() {
                         className="max-h-[90dvh] w-[94vw] max-w-4xl overflow-y-auto bg-[#f7f7f4] px-3 pb-5 pt-12 md:px-8 md:pb-8"
                       >
                         <div className="grid min-w-0 gap-5">
-                          {item.detailImage ? (
+                          {item.detailImages?.length ? (
                             <Carousel className="mx-auto w-full min-w-0 max-w-[38rem]" aria-label={item.title}>
                               <CarouselContent>
-                                {[{ src: item.image, alt: item.title }, item.detailImage].map((slide, index) => (
+                                {[{ src: item.image, alt: item.title }, ...item.detailImages].map((slide, index, slides) => (
                                   <CarouselItem key={slide.src}>
                                     <a href={slide.src} target="_blank" rel="noopener noreferrer" className="block">
                                       <Image src={slide.src} alt={slide.alt} width={1600} height={1200}
                                         className="max-h-[70dvh] w-full object-contain" />
                                       <span className="mt-3 flex h-8 items-center justify-center text-sm text-[#55705d]">
-                                        {index + 1} / 2 · Open full size ↗
+                                        {index + 1} / {slides.length} · Open full size ↗
                                       </span>
                                     </a>
                                   </CarouselItem>
